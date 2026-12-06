@@ -17,14 +17,8 @@
   min-height: 76px;
   border-bottom: 1px solid #38383a;
 }
-.fp-header .fp-brand {
-  font-size: 32px;
-  line-height: 1;
-  font-weight: 850;
-  letter-spacing: -1.4px;
-  color: #fafafa;
-}
-.fp-brand span { color: #7593ff; }
+.fp-brand { display: inline-flex; align-items: center; min-height: 44px; }
+.fp-brand img { display: block; width: clamp(126px, 14vw, 166px); height: auto; }
 .fp-header .fp-motto {
   flex: 1;
   margin: 0 0 0 8px;
