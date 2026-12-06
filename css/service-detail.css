@@ -38,6 +38,19 @@ h2 { margin: 0 0 20px; font-size: clamp(24px,3vw,36px); }
 .web-badge small { display: block; font-size: 10px; font-weight: 450; }
 .web-badge:hover { background: #222; }
 .policy-links, .status { font-size: 14px; }
+.service-status { --status-light: #52dc92; }
+.service-status.is-ended { --status-light: #ff737c; }
+.service-status::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-inline-end: 0.5em;
+  vertical-align: 0.12em;
+  border-radius: 50%;
+  background: var(--status-light);
+  box-shadow: 0 0 5px var(--status-light);
+}
 .hero-preview { width: 100%; border-radius: 12px; }
 .project-info { padding-block: 20px; }
 .project-info h2 { margin-bottom: 12px; font-size: 20px; }
