@@ -1,0 +1,78 @@
+:root {
+  color-scheme: dark;
+  font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  color: #f4f4f5;
+  background: #121214;
+}
+* { box-sizing: border-box; }
+body, figure { margin: 0; }
+a { color: #b7bfff; text-underline-offset: 4px; }
+a:focus-visible { outline: 3px solid #b7bfff; outline-offset: 3px; }
+main { width: min(92%, 1290px); margin: auto; }
+.store-row, .policy-links { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+section { padding: 35px 0; border-bottom: 1px solid #353538; }
+.doc-hero { display: grid; grid-template-columns: 1fr 1.15fr; align-items: center; gap: 5%; padding: 55px 0; }
+.page-app-icon { width: 64px; border-radius: 15px; }
+h1, h2, h3 { line-height: 1.2; letter-spacing: -.04em; }
+h1 { font-size: clamp(38px,5vw,70px); margin: 15px 0; }
+h2 { margin: 0 0 20px; font-size: clamp(24px,3vw,36px); }
+.lead, article p { color: #c8c8ce; }
+.page-app-icon { height: 64px; }
+.store-row { --badge-height: 44px; margin: 24px 0 18px; }
+.store-row a { height: var(--badge-height); display: inline-flex; align-items: center; }
+.store-row img { height: var(--badge-height); width: auto; display: block; }
+/* The official PNG has 192 visible rows within a 250px canvas. */
+.store-row img.google-badge { height: calc(var(--badge-height) * 250 / 192); margin-inline: -7px; }
+.web-badge {
+  box-sizing: border-box;
+  padding: 4px 12px;
+  gap: 9px;
+  border: 1px solid #aaa;
+  border-radius: 7px;
+  background: #050505;
+  color: white;
+  text-decoration: none;
+  font-weight: 650;
+  line-height: 1.2;
+}
+.web-badge small { display: block; font-size: 10px; font-weight: 450; }
+.web-badge:hover { background: #222; }
+.policy-links, .status { font-size: 14px; }
+.hero-preview { width: 100%; border-radius: 12px; }
+.project-info { padding-block: 20px; }
+.project-info h2 { margin-bottom: 12px; font-size: 20px; }
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  column-gap: 24px;
+}
+.info-row {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 8px;
+  padding-block: 5px;
+  border-top: 1px solid #363638;
+  font-size: 15px;
+}
+.info-row > span:first-child { color: #b8b8c0; font-size: 14px; }
+.gallery {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 5px 5px 10px;
+  scrollbar-color: #64646b #202022;
+}
+.gallery a { flex: none; cursor: zoom-in; }
+.gallery img { display: block; width: auto; height: 228px; border-radius: 5px; }
+.gallery.landscape img { height: 96px; }
+.development-methods { display: flex; flex-wrap: wrap; gap: 2px 12px; }
+footer { text-align: center; padding: 15px; font-size: 13px; color: #aaa; }
+footer a { color: inherit; }
+@media (max-width: 760px) {
+  .doc-hero { grid-template-columns: 1fr; gap: 20px; }
+  .doc-hero { padding: 32px 0; }
+  .gallery img { height: 192px; }
+  .gallery.landscape img { height: 82px; }
+  .store-row { gap: 7px; }
+}

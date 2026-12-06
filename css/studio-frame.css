@@ -1,0 +1,51 @@
+.fp-header, .fp-footer {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding-inline: 5vw;
+  font: 400 14px/1.55 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  background: #141416;
+  color: #fafafa;
+}
+.fp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: auto;
+  min-height: 76px;
+  border-bottom: 1px solid #38383a;
+}
+.fp-header .fp-brand {
+  font-size: 32px;
+  line-height: 1;
+  font-weight: 850;
+  letter-spacing: -1.4px;
+  color: #fafafa;
+}
+.fp-brand span { color: #7593ff; }
+.fp-header .fp-motto {
+  flex: 1;
+  margin: 0 0 0 8px;
+  padding-left: 23px;
+  border-left: 1px solid #404044;
+  font-size: 13px;
+  color: #b3b3ba;
+}
+.fp-header nav { display: flex; gap: 24px; color: #ddd; font: inherit; }
+.fp-header a, .fp-footer a { color: inherit; text-decoration: none; }
+.fp-header a:hover, .fp-footer a:hover { text-decoration: underline; }
+.fp-footer {
+  display: block;
+  text-align: center;
+  padding-block: 26px;
+  background: #111113;
+  color: #aaa;
+  font-size: 13px;
+}
+@media (max-width: 760px) {
+  .fp-header { flex-wrap: wrap; gap: 8px 16px; padding-block: 14px; }
+  .fp-header nav { gap: 12px; font-size: 13px; }
+  .fp-header .fp-motto { order: 1; flex-basis: 100%; border: 0; margin: 0; padding: 0; font-size: 12px; }
+}

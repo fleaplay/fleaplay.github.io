@@ -1,0 +1,38 @@
+@font-face {
+  font-family: "No Margin Title Wide";
+  src: url("../fonts/NoMarginTitleWide-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+*{box-sizing:border-box}
+body{margin:0;background:#111113;color:#fafafa;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid white;outline-offset:-4px}
+aside{padding-inline:5vw;display:flex;align-items:center}
+main{display:grid;grid-template-columns:39fr 39fr 22fr}
+.panel{isolation:isolate;position:relative;overflow:hidden;min-height:565px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:70px 25px 55px;border-right:1px solid #ffffff19}
+.panel:before,.panel:after{content:"";position:absolute;inset:0;z-index:-1}
+.squad{background:#102723}
+.squad:before{background:linear-gradient(155deg,#123b3590,#071d1aef),repeating-linear-gradient(90deg,#397562 0 11%,#316750 11% 22%)}
+.pitch{position:absolute;width:125%;height:82%;border:2px solid #aec9ac38;transform:perspective(750px) rotateX(36deg) rotate(-22deg);z-index:-1;background:linear-gradient(to right,transparent 49.8%,#aec9ac38 50%,transparent 50.3%)}
+.pitch:after{content:"";position:absolute;left:39%;top:30%;width:22%;height:40%;border:2px solid #aec9ac38;border-radius:50%}
+.voca:before{background:linear-gradient(180deg,#261d1899,#22190fc7 65%,#1d1815eb),url(../images/vocazoo-map.webp) center/cover}
+.panel img{width:76px;height:76px;border-radius:18px;box-shadow:0 8px 24px #0005}
+.num{position:absolute;top:24px;left:25px;font:13px monospace;letter-spacing:2px;color:#e0dfda}
+.panel h2{margin:20px 0 6px;font-size:clamp(32px,3.45vw,58px);letter-spacing:-2px;line-height:1.2}
+.panel p{margin:12px 0 30px;color:#eee;font-size:17px;line-height:1.65}
+.cta{border:1px solid #fffc;border-radius:5px;padding:10px 17px;font-size:14px;font-weight:650;background:#14141469}
+.panel:hover .cta{background:white;color:#161616}
+.secret{background:radial-gradient(ellipse at 50% 50%,#242429,#151518 61%);border:0}
+.secret b{font:700 100px/1 Georgia,serif;color:#63636d;text-shadow:0 8px 28px #000}
+.secret .num{color:#85858c}
+aside{padding-block:25px;border-bottom:1px solid #323235;color:#bfbfc2;font-size:14px;justify-content:flex-start;gap:25px}
+aside a{display:inline-flex;align-items:center;gap:7px;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:700px){main{grid-template-columns:1fr}
+.panel{min-height:355px;padding:50px 16px 32px}
+.secret{min-height:155px}
+.secret b{font-size:66px}
+aside{flex-wrap:wrap;gap:12px}
+.panel img{width:60px;height:60px}}
+.teaser{text-transform:uppercase;margin-top:9px;color:#acacb6;font:400 16px/1.5 "No Margin Title Wide",sans-serif;letter-spacing:.4px}
+aside img{width:26px;height:26px;border-radius:6px}
